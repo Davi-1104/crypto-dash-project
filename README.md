@@ -1,16 +1,43 @@
-# React + Vite
+# CryptoDash
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive cryptocurrency dashboard built with **React**, **Vite**, **React Router**, and **Chart.js** to browse market data, inspect individual coins, and visualize price trends.
 
-Currently, two official plugins are available:
+**[Live Demo on Vercel](https://crypto-dash-project-nine.vercel.app/)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- **Market Overview:** View cryptocurrency market data in a clean, responsive layout.
+- **Search & Filtering:** Quickly find specific coins by name or symbol.
+- **Coin Details View:** Navigate to dedicated coin pages using client-side routing.
+- **Interactive Charts:** Visualize historical price data rendered with Chart.js.
+- **Production Deployment:** Built with Vite and deployed continuously on Vercel.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the Oxlint configuration
+- **React** — Component-based UI and state management
+- **Vite** — Fast development server and production bundler (`npm run build`)
+- **React Router** — Client-side navigation between views and coin detail pages
+- **Chart.js** — Data visualization and price charts
+- **Coin Data API** — External cryptocurrency market data source (e.g., CoinGecko)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Project Background & Learning Context
+
+This project was built while following a **React course by Brad Traversy**.
+
+- I implemented the codebase hands-on, reading and understanding how components, props, state, routes, and charts work together.
+- I also experimented with and implemented parts on my own to reinforce the concepts.
+- I handled the production build (`npm run build`) and deployed the application to **Vercel**.
+
+## Getting Started
+
+### Prerequisites
+
+- **Node.js** (v18 or higher recommended)
+- **npm**
+
+### Installation & Local Development
+
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/Davi-1104/crypto-dash.git](https://github.com/Davi-1104/crypto-dash.git)
+   cd crypto-dash
